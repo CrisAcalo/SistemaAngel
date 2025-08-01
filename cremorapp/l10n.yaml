@@ -1,0 +1,16 @@
+# l10n.yaml - LA CONFIGURACIÓN MODERNA Y CORRECTA
+
+# Directorio donde están tus archivos .arb
+arb-dir: lib/l10n
+
+# Tu archivo de plantilla
+template-arb-file: app_en.arb
+
+# --- ¡LOS CAMBIOS CLAVE! ---
+
+# 1. El nombre del archivo principal a generar
+output-localization-file: app_localizations.dart
+
+# 2. DÓNDE poner los archivos generados. Los pondremos en una carpeta
+#    nueva para no mezclar código nuestro con código generado.
+output-dir: lib/generated/l10n
